@@ -15,5 +15,8 @@ class FilamentController {
     public function show(int $id) {
         return new ApiResponse(true,new FilamentsDTO(1,"Bambu","PLA Speed", "Green",300,1000,9.99));
     }
+    public function create(FilamentsDTO $filamentData) {
+        // TODO validate filamentData
+    }
 
 }
