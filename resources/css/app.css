@@ -1,9 +1,54 @@
 @import 'tailwindcss';
-
+@import '@fontsource-variable/inter';
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
 @source '../../storage/framework/views/*.php';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-sans: "Inter Variable", ui-sans-serif, system-ui,sans-serif ;
+    --sm-radius: 0.25rem;
+    --radius: 0.5rem;
+    --bg-radius: 1rem;
 }
+
+:root {
+    --text: #0b1b2d;
+    --background: #fbfbfe;
+    --primary: #dcefb8;
+    --secondary: #411e10;
+    --accent: #ff7a7a;
+}
+[data-theme="dark"] {
+    --text: #d2e2f4;
+    --background: #010104;
+    --primary: #344710;
+    --secondary: #efccbe;
+    --accent: #850000;
+}
+.primary-button {
+    background-color: var(--secondary);
+    color: var(--primary);
+    border-radius: var(--radius);
+    font-weight: bold;
+}
+.secondary-button {
+    background-color: var(--primary);
+    color: var(--secondary);
+    border-radius: var(--radius);
+}
+.form input {
+    background-color: lightgray;
+    border: solid black 0.5px;
+    border-radius: var(--radius);
+    min-width: 1.5em;
+    max-width: fit-content;
+}
+.form select {
+    background-color: gainsboro;
+    border-radius: 0.5rem;
+    max-width: fit-content;
+    padding: 0.25em;
+}
+/*
+Paleta de colores:
+https://www.realtimecolors.com/dashboard?colors=0b1b2d-fbfbfe-dcefb8-432011-ff7a7a&fonts=Inter-Inter
+*/
