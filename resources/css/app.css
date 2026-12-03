@@ -8,6 +8,9 @@
     --sm-radius: 0.25rem;
     --radius: 0.5rem;
     --bg-radius: 1rem;
+    --sm-padding: 0.25rem;
+    --padding: 0.5rem;
+    --bg-padding: 1rem;
 }
 
 :root {
@@ -24,16 +27,19 @@
     --secondary: #efccbe;
     --accent: #850000;
 }
-.primary-button {
+.button {
+    border-radius: var(--radius);
+    padding: var(--padding);
+    font-weight: bold;
+    width: fit-content;
+}
+.primary {
     background-color: var(--secondary);
     color: var(--primary);
-    border-radius: var(--radius);
-    font-weight: bold;
 }
-.secondary-button {
+.secondary {
     background-color: var(--primary);
     color: var(--secondary);
-    border-radius: var(--radius);
 }
 .form input {
     background-color: lightgray;
