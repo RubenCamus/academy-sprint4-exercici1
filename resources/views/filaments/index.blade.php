@@ -14,10 +14,10 @@
         <label for="brand">
             Brand
         </label>
-        <input name="brand" type="text">
+        <input name="brand" type="text" value="{{old('brand')}}">
         <label for="material">Material</label>
-        <select name="material" id="material">
-            <option value="PLA">PLA</option>
+        <select name="material" id="material" >
+            <option selected='{{old()}}' value="PLA">PLA</option>
             <option value="PLA Speed">PLA Speed</option>
             <option value="PLA+">PLA+</option>
             <option value="PETG">PETG</option>
